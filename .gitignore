@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+aura.db
+aura.db-*
+data/
+*.log

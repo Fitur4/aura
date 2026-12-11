@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.env
+aura.db
+aura.db-*
+data
+tests
+.git
+.gitignore
+README.md
+run.bat
+setup.bat
